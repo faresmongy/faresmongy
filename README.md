@@ -11,6 +11,8 @@ Python developer in Egypt. I build backends, accessibility tools and computer-vi
 
 - **[FaceControl](https://github.com/faresmongy/FaceControl)**: hands-free computer control for people with motor disabilities. Head movement moves the cursor, blinks click and drag, staring clicks, opening the mouth scrolls, plus an on-screen keyboard and offline voice commands. Python, PySide6, MediaPipe, OpenCV.
 - **[Nasaq](https://github.com/faresmongy/Nasaq)**: an Arabic desktop application that runs a private tutoring business end to end, from students and subscriptions to attendance, exams, payments and Arabic PDF report cards. Python, CustomTkinter, SQLite, ReportLab.
+- **[Class Attendance](https://github.com/faresmongy/class-attendance)**: a Django app where a teacher opens one of their courses and records who came to each class session, with per-teacher access control and a running attendance rate per student. Django, SQLite.
+- **[Operations research in Python](https://github.com/faresmongy/operations-research-python)**: a worked linear-programming example solved with PuLP, as a continuous LP and as an integer program, with the model and the answer explained. Python, PuLP.
 
 Smaller projects:
 
