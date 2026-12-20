@@ -1,6 +1,6 @@
 # Fares Mongy · فارس منجي
 
-Third-year Educational Technology student at Fayoum University, Egypt. I build Python backends, accessibility tools and computer-vision apps.
+Third-year Educational Technology student at Fayoum University, Egypt, expected graduation 2028. I build Python backends, accessibility tools and computer-vision apps.
 
 ## What I build
 
