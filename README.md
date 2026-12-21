@@ -5,7 +5,7 @@ Python developer in Egypt. I build backends, accessibility tools and computer-vi
 ## Currently
 
 - **Python developer at Nasaq**, an Arabic tutoring-management system that private tutors and small centres run their business on: students, groups, subscriptions, attendance, exams, payments and report cards.
-- **Third-year Educational Technology** at Fayoum University, Egypt, expected graduation 2028.
+- **Third-year Educational Technology** at Fayoum University, Egypt, expected graduation 2027.
 
 ## Selected work
 
