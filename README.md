@@ -36,5 +36,6 @@ I tutor school students privately, and Nasaq grew out of that work: it handles t
 ## Contact
 
 - Email: [fmongy9@gmail.com](mailto:fmongy9@gmail.com)
+- CV: [cv.pdf](https://github.com/faresmongy/cv/blob/main/cv.pdf)
 - LinkedIn: [fares-mongy-1ba705391](https://www.linkedin.com/in/fares-mongy-1ba705391)
 - GitHub: [github.com/faresmongy](https://github.com/faresmongy)
