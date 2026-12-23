@@ -21,7 +21,12 @@ Smaller: **[self-driving-car-](https://github.com/faresmongy/self-driving-car-)*
 
 ## Open source
 
-Nothing upstream yet. The forks on this account (click, tqdm, pluggy, humanize, dart-neats) are copies of libraries I read and use, unmodified.
+Four pull requests upstream, all open at the time of writing:
+
+- [pytest-dev/pluggy #881](https://github.com/pytest-dev/pluggy/pull/881): stop `call_historic` keeping a reference to the caller's `kwargs`.
+- [python-humanize/humanize #577](https://github.com/python-humanize/humanize/pull/577): do not add the number to a translated plural form that already carries it, as Arabic does with its dual.
+- [tqdm/tqdm #2001](https://github.com/tqdm/tqdm/pull/2001): return `NotImplemented` when comparing a progress bar with another type.
+- [google/dart-neats #431](https://github.com/google/dart-neats/pull/431): add `retryIfValue`, so a retry can depend on the value that came back.
 
 ## Teaching
 
