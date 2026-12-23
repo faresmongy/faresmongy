@@ -10,7 +10,7 @@ Python, Django, SQL, pytest, ruff, Git and GitHub Actions for the backend work. 
 
 ## Main projects
 
-- **[nasaq-api](https://github.com/faresmongy/nasaq-api)**: a Django REST Framework API for tutoring centres. An independent open-source implementation of the same domain as Nasaq, not Nasaq's source.
+- **[nasaq-api](https://github.com/faresmongy/nasaq-api)**: a Django REST Framework API for tutoring centres, deployed and running on PostgreSQL at [nasaq-api-eight.vercel.app/api/docs](https://nasaq-api-eight.vercel.app/api/docs/). An independent open-source implementation of the same domain as Nasaq, not Nasaq's source.
 - **[FaceControl](https://github.com/faresmongy/FaceControl)**: hands-free computer control for people with motor disabilities. Head movement moves the pointer, blinks click and drag, dwelling clicks, opening the mouth scrolls, with an on-screen Arabic and English keyboard and offline voice commands. Python, PySide6, MediaPipe. 54 tests.
 - **[Nasaq](https://github.com/faresmongy/Nasaq)**: Founder and Developer of Nasaq, an Arabic desktop management system built for private tutors. Students, subscriptions, attendance, exams, payments and Arabic PDF report cards. Python, CustomTkinter, SQLite. The source is proprietary; the repository documents the product.
 - **[Nuqta](https://github.com/faresmongy/Nuqta)**: an offline Arabic maths game for first-year preparatory students, with 16 lessons on an adventure map, 132 question templates and a boss at the end of each world. Flutter, Dart.
