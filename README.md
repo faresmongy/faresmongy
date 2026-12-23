@@ -15,7 +15,7 @@ Python, Django, SQL, pytest, ruff, Git and GitHub Actions. PySide6 and Qt, Custo
 - **[Nuqta](https://github.com/faresmongy/Nuqta)**: an offline Arabic maths game for first-year preparatory students, with 16 lessons on an adventure map, 132 question templates and a boss at the end of each world. Flutter, Dart.
 - **[Class Attendance](https://github.com/faresmongy/class-attendance)**: a Django app where a teacher opens one of their courses and records who came to each class session, with per-teacher access control and a running attendance rate per student. Django, SQLite. 23 tests.
 - **[Operations research in Python](https://github.com/faresmongy/operations-research-python)**: a worked linear-programming example with PuLP, solved as a continuous LP and as an integer program, with the model, the answer and the solver output explained. Python, PuLP.
-- **[roput.py](https://github.com/faresmongy/roput.py)**: a five-servo robotic arm that copies your hand in real time. MediaPipe reads the hand, Python computes the angles, an Arduino drives the servos.
+- **[five-servo-robotic-hand](https://github.com/faresmongy/five-servo-robotic-hand)**: a five-servo robotic arm that copies your hand in real time. MediaPipe reads the hand, Python computes the angles, an Arduino drives the servos.
 
 Smaller: **[self-driving-car](https://github.com/faresmongy/self-driving-car)**, a car that learns to drive a track by itself through NEAT neuroevolution, generation by generation.
 
