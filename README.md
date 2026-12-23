@@ -28,9 +28,9 @@ Four pull requests upstream, all open at the time of writing:
 - [tqdm/tqdm #2001](https://github.com/tqdm/tqdm/pull/2001): return `NotImplemented` when comparing a progress bar with another type.
 - [google/dart-neats #431](https://github.com/google/dart-neats/pull/431): add `retryIfValue`, so a retry can depend on the value that came back.
 
-## Teaching
+## Tutoring
 
-I run a private tutoring business for school students, and I built the software that runs it: Nasaq for the admin, students, subscriptions, attendance and report cards, and Nuqta as the maths game for the first-year preparatory curriculum.
+I tutor school students privately, and Nasaq grew out of that work: it handles the admin, students, subscriptions, attendance and report cards, and Nuqta is the maths game for the first-year preparatory curriculum.
 
 ## Contact
 
