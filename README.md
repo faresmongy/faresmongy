@@ -1,34 +1,34 @@
 # Fares Mongy · فارس منجي
 
-Python developer in Egypt. I build backends, accessibility tools and computer-vision apps.
+Python developer in Egypt. I build Django backends, accessibility tools and computer-vision apps, and I write tests for them.
 
-## Currently
+Third-year Educational Technology student at Fayoum University, expected graduation 2027. Looking for a junior Python or backend role, remote.
 
-- **Founder and developer of Nasaq**, my own tutoring business and the Arabic management system that runs it: students, groups, subscriptions, attendance, exams, payments and report cards.
-- **Third-year Educational Technology** at Fayoum University, Egypt, expected graduation 2027.
+## Technologies
 
-## Selected work
+Python, Django, SQL, pytest, ruff, Git and GitHub Actions. PySide6 and Qt, CustomTkinter, MediaPipe, OpenCV, NumPy and PuLP for the desktop, vision and modelling work. Flutter and Dart for Nuqta.
 
-- **[FaceControl](https://github.com/faresmongy/FaceControl)**: hands-free computer control for people with motor disabilities. Head movement moves the cursor, blinks click and drag, staring clicks, opening the mouth scrolls, plus an on-screen keyboard and offline voice commands. Python, PySide6, MediaPipe, OpenCV.
-- **[Nasaq](https://github.com/faresmongy/Nasaq)**: an Arabic desktop application that runs a private tutoring business end to end, from students and subscriptions to attendance, exams, payments and Arabic PDF report cards. Python, CustomTkinter, SQLite, ReportLab.
-- **[Class Attendance](https://github.com/faresmongy/class-attendance)**: a Django app where a teacher opens one of their courses and records who came to each class session, with per-teacher access control and a running attendance rate per student. Django, SQLite.
-- **[Operations research in Python](https://github.com/faresmongy/operations-research-python)**: a worked linear-programming example solved with PuLP, as a continuous LP and as an integer program, with the model and the answer explained. Python, PuLP.
+## Main projects
 
-Smaller projects:
+- **[FaceControl](https://github.com/faresmongy/FaceControl)**: hands-free computer control for people with motor disabilities. Head movement moves the pointer, blinks click and drag, dwelling clicks, opening the mouth scrolls, with an on-screen Arabic and English keyboard and offline voice commands. Python, PySide6, MediaPipe. 53 tests.
+- **[Nasaq](https://github.com/faresmongy/Nasaq)**: an Arabic desktop application that runs a private tutoring business end to end, from students and subscriptions to attendance, exams, payments and Arabic PDF report cards. Python, CustomTkinter, SQLite. The source is proprietary; the repository documents the product.
+- **[Nuqta](https://github.com/faresmongy/Nuqta)**: an offline Arabic maths game for first-year preparatory students, with 16 lessons on an adventure map, 132 question templates and a boss at the end of each world. Flutter, Dart.
+- **[Class Attendance](https://github.com/faresmongy/class-attendance)**: a Django app where a teacher opens one of their courses and records who came to each class session, with per-teacher access control and a running attendance rate per student. Django, SQLite. 10 tests.
+- **[Operations research in Python](https://github.com/faresmongy/operations-research-python)**: a worked linear-programming example with PuLP, solved as a continuous LP and as an integer program, with the model, the answer and the solver output explained. Python, PuLP.
+- **[roput.py](https://github.com/faresmongy/roput.py)**: a five-servo robotic arm that copies your hand in real time. MediaPipe reads the hand, Python computes the angles, an Arduino drives the servos.
 
-- **[Lap Store](https://github.com/faresmongy/lap-store)**: an online store for imported laptops, with a product catalogue, cart and checkout. React.
-- **[Self-driving car](https://github.com/faresmongy/self-driving-car-)**: a car that learns to drive itself through NEAT neuroevolution, generation by generation, with no hand-written driving rules.
-- **[Robotic arm](https://github.com/faresmongy/roput.py)**: a five-servo arm that copies my own arm in real time. MediaPipe tracks the joints, Python computes the angles, an Arduino drives the servos.
+Smaller: **[self-driving-car-](https://github.com/faresmongy/self-driving-car-)**, a car that learns to drive a track by itself through NEAT neuroevolution, generation by generation.
 
-## What I'm looking for
+## Open source
 
-A junior Python or backend role, remote, where I can own real features.
+Nothing upstream yet. The forks on this account (click, tqdm, pluggy, humanize, dart-neats) are copies of libraries I read and use, unmodified.
 
-## Stack
+## Teaching
 
-Python, Django, Flask, SQL, PySide6 and Qt, CustomTkinter, MediaPipe, OpenCV, Git.
+I run a private tutoring business for school students, and I built the software that runs it: Nasaq for the admin, students, subscriptions, attendance and report cards, and Nuqta as the maths game for the first-year preparatory curriculum.
 
 ## Contact
 
 - Email: [fmongy9@gmail.com](mailto:fmongy9@gmail.com)
 - LinkedIn: [fares-mongy-1ba705391](https://www.linkedin.com/in/fares-mongy-1ba705391)
+- GitHub: [github.com/faresmongy](https://github.com/faresmongy)
