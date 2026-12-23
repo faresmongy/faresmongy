@@ -1,17 +1,17 @@
 # Fares Mongy · فارس منجي
 
-Python developer in Egypt. I build Django backends, accessibility tools and computer-vision apps, and I write tests for them.
+Python and backend developer in Egypt. Backend work in Python and Django is my specialism; AI, computer vision and robotics are the areas I work in alongside it. I write tests for what I build.
 
 Third-year Educational Technology student at Fayoum University, expected graduation 2027. Looking for a junior Python or backend role, remote.
 
 ## Technologies
 
-Python, Django, SQL, pytest, ruff, Git and GitHub Actions. PySide6 and Qt, CustomTkinter, MediaPipe, OpenCV, NumPy and PuLP for the desktop, vision and modelling work. Flutter and Dart for Nuqta.
+Python, Django, SQL, pytest, ruff, Git and GitHub Actions for the backend work. Alongside it: PySide6 and Qt, CustomTkinter, MediaPipe, OpenCV and NumPy for the desktop, computer-vision and AI work; PuLP for the modelling; Flutter and Dart for Nuqta.
 
 ## Main projects
 
 - **[FaceControl](https://github.com/faresmongy/FaceControl)**: hands-free computer control for people with motor disabilities. Head movement moves the pointer, blinks click and drag, dwelling clicks, opening the mouth scrolls, with an on-screen Arabic and English keyboard and offline voice commands. Python, PySide6, MediaPipe. 54 tests.
-- **[Nasaq](https://github.com/faresmongy/Nasaq)**: an Arabic desktop application that runs a private tutoring business end to end, from students and subscriptions to attendance, exams, payments and Arabic PDF report cards. Python, CustomTkinter, SQLite. The source is proprietary; the repository documents the product.
+- **[Nasaq](https://github.com/faresmongy/Nasaq)**: Founder and Developer of Nasaq, an Arabic desktop management system built for private tutors. Students, subscriptions, attendance, exams, payments and Arabic PDF report cards. Python, CustomTkinter, SQLite. The source is proprietary; the repository documents the product.
 - **[Nuqta](https://github.com/faresmongy/Nuqta)**: an offline Arabic maths game for first-year preparatory students, with 16 lessons on an adventure map, 132 question templates and a boss at the end of each world. Flutter, Dart.
 - **[Class Attendance](https://github.com/faresmongy/class-attendance)**: a Django app where a teacher opens one of their courses and records who came to each class session, with per-teacher access control and a running attendance rate per student. Django, SQLite. 23 tests.
 - **[Operations research in Python](https://github.com/faresmongy/operations-research-python)**: a worked linear-programming example with PuLP, solved as a continuous LP and as an integer program, with the model, the answer and the solver output explained. Python, PuLP.
